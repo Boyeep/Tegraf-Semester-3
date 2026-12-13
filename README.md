@@ -1,8 +1,8 @@
-# Praktikum Teori Graf — Semester 3
+# Praktikum Teori Graf (Semester 3)
 
 Diperlukan Python 3.10 atau lebih baru dengan Tkinter. Buka terminal di folder repositori. Jika perintah `py -3` tidak tersedia, gunakan `python` atau `python3`.
 
-## Praktikum 1 — Subsekuens Naik Terpanjang
+## Praktikum 1 (Subsekuens Naik Terpanjang)
 
 1. **Jalankan** `py -3 praktikum-1/main.py`.
 2. **Input** hingga 500 bilangan bulat, dipisahkan koma, titik koma, spasi, atau baris baru. Bisa juga memilih **Contoh deret**.

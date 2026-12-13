@@ -36,7 +36,7 @@ class LISApp:
         self.values: list[int] = []
         self.result: LISResult | None = None
         self.result_text = tk.StringVar()
-        self.length_text = tk.StringVar(value="—")
+        self.length_text = tk.StringVar(value="-")
         self.input_status = tk.StringVar()
         self.total = tk.StringVar()
 
@@ -177,7 +177,7 @@ class LISApp:
         except ValueError as error:
             self.values = []
             self.result = None
-            self.length_text.set("—")
+            self.length_text.set("-")
             self.result_text.set("")
             self.total.set("")
             self.input_status.set(str(error))
@@ -204,7 +204,7 @@ class LISApp:
             included = index in chosen
             self.table.insert("", "end", values=(
                 index + 1, value, result.lengths[index],
-                previous + 1 if previous is not None else "—", "Ya" if included else "—",
+                previous + 1 if previous is not None else "-", "Ya" if included else "-",
             ), tags=("lis",) if included else ())
 
     def copy_result(self) -> None:

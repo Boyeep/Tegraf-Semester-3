@@ -1,4 +1,4 @@
-# Praktikum 1 — Subsekuens Naik Terpanjang
+# Praktikum 1 (Subsekuens Naik Terpanjang)
 
 Program menerima deret bilangan bulat dan menemukan satu *longest increasing subsequence* (LIS). Elemen terpilih mempertahankan urutan posisinya di deret asal. Setiap nilai terpilih harus lebih besar daripada nilai sebelumnya, sehingga nilai yang sama tidak memperpanjang LIS.
 
